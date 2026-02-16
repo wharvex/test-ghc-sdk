@@ -1,0 +1,1 @@
+Generate a .gitignore for this project.
